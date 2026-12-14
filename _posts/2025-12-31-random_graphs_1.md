@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Random Graphs, pt. 1"
-tags: [Math, Random graph theory]
+tags: [math, random-graphs, probability]
 published: true 
 ---
 

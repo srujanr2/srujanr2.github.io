@@ -1,9 +1,11 @@
 ---
 layout: post
 title: "L^p Spaces and their Duals"
-tags: [Math, Analysis]
-published: false
+tags: [math, analysis, functional-analysis]
+published: false 
 ---
+
+(I started writing this post before
 
 The Fall semester just ended and I've wanted to start writing a blog for a while--since my friends encouraged me to do so in the Summer--so here's the first post. I will hopefully post typed-up notes and other projects on here. I wasn't really sure what to post about here, so I'll write about a few things from *Real Analysis, MA540*, a class I took last semester.
 
@@ -25,6 +27,6 @@ If we go back to our example of $$\mathbb{R}^n$$ (or, of course, any finite-dime
 
 I like to think of linear functionals as shadows that a vector $$v$$ casts on its environment from a given direction $$b_i$$. If we only know what $$b_i^* v$$ looks like for one $$i$$, we don't have enough to guess what $$v$$ is. But if you know what the shadow of $$v$$ looks like from <u>sufficiently many, different</u> directions, we are able to sketch $$v$$ well enough to exactly determine what it is. 
 
-However, this last heuristic kind of falls apart when we get to infinitely many dimensions. First of all, my definition of the dual $$v^*$$ of a vector $$v$$ relied on $$\dim V < \infty$$ to uniquely complete it to all of $$V$$. If you noticed "Hey! $$b_i^*$$ looks like $$\left< \cdot, b_i \right>$$, can we use that instead?" while you would be correct to say this, it turns out that forcing an inner product to compatible with our notion of Banach spaces is a little **too** stron for our purposes. (This gives you what is called a (Hilbert space)[https://e.math.cornell.edu/people/belk/measuretheory/HilbertSpaces.pdf], which is also a useful definition.)
+However, this last heuristic kind of falls apart when we get to infinitely many dimensions. First of all, my definition of the dual $$v^*$$ of a vector $$v$$ relied on $$\dim V < \infty$$ to uniquely complete it to all of $$V$$. If you noticed "Hey! $$b_i^*$$ looks like $$\left< \cdot, b_i \right>$$, can we use that instead?" while you would be correct to say this, it turns out that forcing an inner product to compatible with our notion of Banach spaces is a little **too** strong for our purposes. (This gives you what is called a (Hilbert space)[https://e.math.cornell.edu/people/belk/measuretheory/HilbertSpaces.pdf], which is also a useful definition.)
 
 In infinite dimensions, this '$$n$$ shadows determines a vector' idea is doomed to fail. 
