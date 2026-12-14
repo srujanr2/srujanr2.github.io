@@ -32,8 +32,10 @@ plugins:
 titles_from_headings:
   strip_title: true
   collections: true
-    problems:
-      output: true
+
+collections:
+  problems:
+    output: true
 
 defaults:
   - scope:
@@ -41,5 +43,3 @@ defaults:
       type: posts
     values:
       tags: Other
-
-    
